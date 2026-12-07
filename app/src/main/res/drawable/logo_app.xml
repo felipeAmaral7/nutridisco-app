@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Fundo quadrado com cantos arredondados (squircle rx=26) -->
+    <path
+        android:fillColor="#754735"
+        android:pathData="M26,0 h68 a26,26 0 0,1 26,26 v68 a26,26 0 0,1 -26,26 h-68 a26,26 0 0,1 -26,-26 v-68 a26,26 0 0,1 26,-26 z" />
+
+    <!-- Círculo intermediário (r=49) -->
+    <path
+        android:fillColor="#C9AA8F"
+        android:pathData="M60,11 A49,49 0 1,0 60,109 A49,49 0 1,0 60,11 Z" />
+
+    <!-- Cabeça da criança (r=8) -->
+    <path
+        android:fillColor="#FFF8EC"
+        android:pathData="M60,37 A8,8 0 1,0 60,53 A8,8 0 1,0 60,37 Z" />
+
+    <!-- Corpo, braços e pernas da criança -->
+    <path
+        android:strokeColor="#FFF8EC"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M60,59 v13 m-13,-9 l13,-4 l13,4 m-13,9 l-8,10 m8,-10 l9,9" />
+</vector>

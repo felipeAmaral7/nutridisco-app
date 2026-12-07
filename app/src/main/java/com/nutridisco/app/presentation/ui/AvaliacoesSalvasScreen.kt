@@ -245,8 +245,8 @@ private fun BannerSuperiorRetratil(collapseFraction: Float) {
                 contentAlignment = Alignment.Center
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.img_personagem_abertura),
-                    contentDescription = "Avatar NutriDisco",
+                    painter = painterResource(id = R.drawable.logo_app),
+                    contentDescription = "Logo NutriDisco",
                     modifier = Modifier.size(avatarImgSize)
                 )
             }

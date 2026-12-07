@@ -61,7 +61,7 @@ fun AberturaScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            // Ilustração Circular da Personagem
+            // Ilustração Circular da Logo
             Box(
                 modifier = Modifier
                     .size(150.dp)
@@ -70,8 +70,8 @@ fun AberturaScreen(
                 contentAlignment = Alignment.Center
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.img_personagem_abertura),
-                    contentDescription = "Personagem NutriDisco",
+                    painter = painterResource(id = R.drawable.logo_app),
+                    contentDescription = "Logo NutriDisco",
                     modifier = Modifier.size(136.dp)
                 )
             }
