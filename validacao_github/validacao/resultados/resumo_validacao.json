@@ -1,0 +1,17 @@
+{
+ "linhas_seed": 240,
+ "peso_linhas_comparadas": 120,
+ "peso_divergencias": 0,
+ "integridade_ocorrencias": [
+  [
+   "ESTATURA",
+   "M",
+   24,
+   "igual ao mês anterior"
+  ]
+ ],
+ "fronteira_casos_0.1kg": 10386,
+ "fronteira_divergentes_0.1kg": 0,
+ "fronteira_casos_0.01kg": 102780,
+ "fronteira_divergentes_0.01kg": 1080
+}
