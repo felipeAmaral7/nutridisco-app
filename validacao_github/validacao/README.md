@@ -13,5 +13,4 @@ Materiais complementares da monografia (Apêndice C). Os scripts conferem a tabe
 Na raiz do repositório, com Python 3 (sem dependências externas):
 
 ```
-python3 validacao/validacao.py app/src/main/assets/database/seed_nutridisco.sql validacao/tabela_sesai_peso.csv validacao/resultados
-```
+python3 validacao_github/validacao/validacao.py app/src/main/assets/database/seed_nutridisco.sql validacao_github/validacao/tabela_sesai_peso.csv validacao_github/validacao/resultados```
